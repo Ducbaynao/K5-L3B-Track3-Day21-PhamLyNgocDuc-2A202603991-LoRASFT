@@ -1,0 +1,13 @@
+{
+  "origin": "User-provided Colab logs and summary in this conversation",
+  "local_training_or_evaluation_performed": false,
+  "compare_json": "Exact numeric transcription of user-provided JSON summary",
+  "mask_audit_json": "Partial reconstruction from printed values, not original JSON",
+  "missing": [
+    "Original per-run JSON including trials and task_ids",
+    "Adapter weights and train_meta.json",
+    "Successful export and round-trip",
+    "Adapter/GGUF download links"
+  ],
+  "export_status": "Failed at merge: missing adapter_config.json"
+}

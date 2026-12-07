@@ -1,0 +1,16 @@
+{
+  "source": "Transcribed from user-provided Colab output; not a local rerun",
+  "task_id": "A-0002",
+  "step": 3,
+  "mode": "decision",
+  "n_tokens": 1194,
+  "n_supervised": 37,
+  "per_mode": {
+    "decision": 37,
+    "all-assistant": 106,
+    "everything": 1194
+  },
+  "prompt_alignment_ok": true,
+  "tool_results_supervised": false,
+  "whole_trajectory_prefix_count": "1/4"
+}

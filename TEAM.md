@@ -1,27 +1,15 @@
-# LAB 21 · Nhóm
+# LAB 21 · Cá nhân
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên: Phạm Lý Ngọc Đức · Lớp: L3B · MSSV: 2A202603991.
+Repo: K5-L3B-Track3-Day21-PhamLyNgocDuc-2A202603991-LoRASFT.
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
+| 1 | Phạm Lý Ngọc Đức | 2A202603991 | Thực hiện bài cá nhân | Chưa xác nhận |
 
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+## PhamLyNgocDuc-2A202603991
 
-# Cá nhân
-
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
-
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1, CP2, CP3; CP4 đã thử nhưng dừng vì không tìm thấy adapter.
+- Đã làm gì: Chạy mask audit, smoke test và train LoRA trên Colab T4; thực hiện so sánh base/adapted và kiểm tra SQL regression. Thử export GGUF nhưng chưa hoàn tất; báo cáo ghi rõ giới hạn và bằng chứng còn thiếu.
+- Đóng góp: 100% trong bài cá nhân. Dùng ChatGPT/Codex hỗ trợ giải thích, xử lý lỗi và biên tập hồ sơ.
+- Trước khi nộp: đọc lại nhận xét và kết luận để bảo đảm hiểu, xác nhận trạng thái nộp LMS.

@@ -1,0 +1,387 @@
+== train ('tool',) · r=16 α=32 lr=0.0002 epochs=1.0 → adapters/n21-lora-smoke ==
+device: Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)
+dataset: {"read": 1058, "after_verdict_filter": 782, "after_dedupe": 727, "rows": 32, "tokens": 34252, "supervised_tokens": 977, "supervised_share": 0.0285}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+model.safetensors: downloading bytes:   1% 17.9M/1.50G [00:00<00:43, 34.1MB/s]
+model.safetensors: downloading bytes:  13% 192M/1.50G [00:01<00:05, 254MB/s, 15.4MB/s  ]
+model.safetensors: downloading bytes:  22% 338M/1.50G [00:01<00:05, 220MB/s, 29.9MB/s  ]
+model.safetensors: downloading bytes:  26% 390M/1.50G [00:01<00:04, 233MB/s, 32.9MB/s  ]
+model.safetensors: downloading bytes:  31% 465M/1.50G [00:02<00:04, 246MB/s, 38.5MB/s  ]
+model.safetensors: downloading bytes:  43% 646M/1.50G [00:02<00:02, 302MB/s, 53.0MB/s  ]
+model.safetensors: downloading bytes:  50% 753M/1.50G [00:03<00:03, 197MB/s, 61.4MB/s  ]
+model.safetensors: downloading bytes:  54% 812M/1.50G [00:03<00:04, 168MB/s, 64.4MB/s  ]
+model.safetensors: downloading bytes:  55% 832M/1.50G [00:03<00:03, 171MB/s, 65.2MB/s  ]
+model.safetensors: downloading bytes:  59% 891M/1.50G [00:04<00:03, 182MB/s, 68.5MB/s  ]
+model.safetensors: downloading bytes:  61% 914M/1.50G [00:04<00:03, 190MB/s, 69.9MB/s  ]
+model.safetensors: downloading bytes:  79% 1.18G/1.50G [00:05<00:01, 258MB/s, 86.7MB/s  ]
+model.safetensors: downloading bytes:  84% 1.26G/1.50G [00:05<00:01, 216MB/s, 91.0MB/s  ]
+model.safetensors: reconstructing file:  77% 1.15G/1.50G [00:05<00:01, 185MB/s, 76.6MB/s  ]
+model.safetensors: reconstructing file:  85% 1.27G/1.50G [00:06<00:00, 251MB/s, 85.0MB/s  ]
+model.safetensors: reconstructing file:  92% 1.38G/1.50G [00:09<00:01, 79.7MB/s, 93.9MB/s  ]
+model.safetensors: downloading bytes: 100% 1.26G/1.26G [00:09<00:00, 134MB/s, 91.1MB/s  ]
+model.safetensors: reconstructing file: 100% 1.50G/1.50G [00:09<00:00, 160MB/s, 89.4MB/s  ]
+Loading weights: 100% 311/311 [00:01<00:00, 291.98it/s]
+generation_config.json: 100% 239/239 [00:00<00:00, 1.15MB/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+trainable params: 10,092,544 / 606,142,464 (1.67%)
+  0% 0/4 [00:00<?, ?it/s]
+metadata.json: 100% 1.08k/1.08k [00:00<00:00, 4.39MB/s]
+
+Downloading bytes:           |  0.00B            
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+
+Fetching 7 files:   0% 0/7 [00:00<?, ?it/s]
+
+Reconstructing (incomplete total...):   0% 0.00/219 [00:00<?, ?B/s]           
+
+Reconstructing (incomplete total...): 100% 219/219 [00:00<00:00, 1.93kB/s]
+Downloading bytes: 100% 219/219 [00:00<00:00, 1.92kB/s]
+
+
+Fetching 7 files:  29% 2/7 [00:00<00:00, 17.46it/s]
+
+Reconstructing (incomplete total...):   0% 219/10.9M [00:00<1:34:36, 1.93kB/s]
+
+Reconstructing (incomplete total...):   0% 219/10.9M [00:00<1:34:42, 1.93kB/s]
+
+Reconstructing (incomplete total...):   0% 11.4k/11.0M [00:00<1:34:37, 1.93kB/s]
+
+Reconstructing (incomplete total...):   0% 13.2k/11.0M [00:00<1:34:37, 1.93kB/s]
+
+Reconstructing (incomplete total...):   0% 16.0k/11.0M [00:00<1:34:37, 1.93kB/s]
+
+Reconstructing (incomplete total...):   3% 352k/11.0M [00:00<00:16, 658kB/s]    
+Downloading bytes:   2% 268k/11.0M [00:00<00:21, 502kB/s]
+Downloading bytes:   5% 522k/11.0M [00:00<00:11, 931kB/s,  502kB/s  ]
+
+Reconstructing (incomplete total...): 100% 11.0M/11.0M [00:00<00:00, 19.1MB/s,  658kB/s  ]
+
+
+Fetching 7 files: 100% 7/7 [00:00<00:00,  8.87it/s]
+
+Downloading bytes: 100% 1.63M/1.63M [00:00<00:00, 931kB/s,  931kB/s  ]
+Download complete: 100% 1.63M/1.63M [00:00<00:00, 931kB/s,  931kB/s  ]
+
+Reconstruction complete: 100% 11.0M/11.0M [00:00<00:00, 19.1MB/s, 19.1MB/s  ]             
+
+
+metadata.json: 100% 1.88k/1.88k [00:00<00:00, 6.33MB/s]
+
+
+
+Downloading bytes:           |  0.00B            
+
+
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+
+
+
+Download complete: 100% 1.63M/1.63M [00:01<00:00, 1.13MB/s,  931kB/s  ]
+Reconstruction complete: 100% 11.0M/11.0M [00:01<00:00, 7.58MB/s, 19.1MB/s  ]
+
+
+
+
+Reconstructing (incomplete total...):   0% 0.00/5.54k [00:00<?, ?B/s]         
+
+
+
+Reconstructing (incomplete total...): 100% 5.54k/5.54k [00:00<00:00, 45.5kB/s]
+
+
+Downloading bytes: 100% 5.54k/5.54k [00:00<00:00, 45.3kB/s]
+
+
+
+
+Fetching 21 files:   5% 1/21 [00:00<00:02,  8.16it/s]
+
+
+
+Reconstructing (incomplete total...):  83% 5.54k/6.69k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...):  24% 6.69k/27.6k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...):  52% 27.6k/53.0k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...):  52% 27.6k/53.2k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...):  92% 53.2k/57.6k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...):  83% 57.6k/69.0k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...):  91% 69.0k/76.2k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...):  90% 76.2k/85.0k [00:00<00:00, 45.5kB/s]
+
+
+
+Reconstructing (incomplete total...): 100% 85.0k/85.0k [00:00<00:00, 444kB/s] 
+
+
+Downloading bytes: 100% 85.0k/85.0k [00:00<00:00, 443kB/s] 
+
+
+
+
+Fetching 21 files:  48% 10/21 [00:00<00:00, 51.15it/s]
+
+
+
+Reconstructing (incomplete total...):  89% 85.0k/95.9k [00:00<00:00, 444kB/s]
+
+
+
+Reconstructing (incomplete total...):  90% 95.9k/107k [00:00<00:00, 444kB/s] 
+
+
+
+Reconstructing (incomplete total...):  90% 107k/118k [00:00<00:00, 444kB/s] 
+
+
+
+Reconstructing (incomplete total...):  93% 118k/127k [00:00<00:00, 444kB/s]
+
+
+
+Reconstructing (incomplete total...):  85% 127k/149k [00:00<00:00, 444kB/s]
+
+
+
+Reconstructing (incomplete total...):  94% 149k/158k [00:00<00:00, 444kB/s]
+
+
+
+Reconstructing (incomplete total...):  96% 158k/165k [00:00<00:00, 444kB/s]
+
+
+
+Reconstructing (incomplete total...):  91% 165k/182k [00:00<00:00, 444kB/s]
+
+
+
+Reconstructing (incomplete total...): 100% 182k/182k [00:00<00:00, 657kB/s]
+
+
+Downloading bytes: 100% 182k/182k [00:00<00:00, 656kB/s]  
+
+
+
+
+Fetching 21 files:  86% 18/21 [00:00<00:00, 62.78it/s]
+
+
+
+Reconstructing (incomplete total...):  97% 182k/187k [00:00<00:00, 657kB/s]
+
+
+
+Reconstructing (incomplete total...):  96% 187k/194k [00:00<00:00, 657kB/s]
+
+
+
+Fetching 21 files: 100% 21/21 [00:00<00:00, 57.61it/s]
+
+
+
+Download complete: 100% 200k/200k [00:00<00:00, 656kB/s]
+
+
+
+Reconstruction complete: 100% 200k/200k [00:00<00:00, 657kB/s]             
+metadata.json: 100% 1.16k/1.16k [00:00<00:00, 4.34MB/s]
+
+Downloading bytes:           |  0.00B            
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+
+
+
+Fetching 8 files:   0% 0/8 [00:00<?, ?it/s]
+
+Reconstructing (incomplete total...):   0% 0.00/5.91M [00:00<?, ?B/s]         
+
+Reconstructing (incomplete total...):   0% 0.00/5.91M [00:00<?, ?B/s]
+
+Reconstructing (incomplete total...):   0% 1.56k/5.91M [00:00<06:47, 14.5kB/s]
+Downloading bytes:   0% 1.56k/5.91M [00:00<06:49, 14.4kB/s]
+
+
+
+
+Fetching 8 files:  25% 2/8 [00:00<00:00, 18.46it/s]
+
+Reconstructing (incomplete total...):   0% 1.56k/5.91M [00:00<06:47, 14.5kB/s]
+
+Reconstructing (incomplete total...):   0% 1.79k/5.92M [00:00<06:48, 14.5kB/s]
+
+Reconstructing (incomplete total...):   0% 12.9k/5.93M [00:00<06:47, 14.5kB/s]
+
+Reconstructing (incomplete total...):   0% 14.8k/5.93M [00:00<06:47, 14.5kB/s]
+
+Reconstructing (incomplete total...):   0% 18.8k/5.95M [00:00<06:48, 14.5kB/s]
+
+Reconstructing (incomplete total...): 100% 5.95M/5.95M [00:00<00:00, 11.9MB/s]
+Downloading bytes:  24% 1.45M/5.95M [00:00<00:01, 2.89MB/s]
+
+
+
+
+Fetching 8 files: 100% 8/8 [00:00<00:00, 14.15it/s]
+
+Downloading bytes: 100% 1.45M/1.45M [00:00<00:00, 2.89MB/s, 2.89MB/s  ]
+Download complete: 100% 1.45M/1.45M [00:00<00:00, 2.89MB/s, 2.89MB/s  ]
+
+Reconstruction complete: 100% 5.95M/5.95M [00:00<00:00, 9.48MB/s, 11.9MB/s  ]
+Download complete: 100% 1.45M/1.45M [00:00<00:00, 2.31MB/s, 2.89MB/s  ]
+Download complete: 100% 200k/200k [00:07<00:00, 28.1kB/s]
+Reconstruction complete: 100% 200k/200k [00:07<00:00, 28.1kB/s]
+ 50% 2/4 [00:18<00:16,  8.50s/it][W1207 09:32:43.699559258 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1549795328 bytes (free: 1404895232, total: 15637086208).
+[W1207 09:32:46.655509637 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1608515584 bytes (free: 1459421184, total: 15637086208).
+{'train_runtime': '29.12', 'train_samples_per_second': '1.099', 'train_steps_per_second': '0.137', 'train_loss': '0.6882', 'epoch': '1'}
+100% 4/4 [00:29<00:00,  7.28s/it]
+saved adapter → /content/lab21/lab21/adapters/n21-lora-smoke  (0.5 min)
+
+rows 32 · supervised 2.9% of tokens · 10,092,544 trainable params · 0.5 min
+Loss giảm chưa nói lên điều gì. Bước 3 mới trả lời: model có làm đúng task trên dev không?
+
+== train ('tool',) · r=16 α=32 lr=0.0002 epochs=1.0 → adapters/n21-lora ==
+device: Tesla T4: compute 7.x < 8.0 → fp16 (bf16 would be emulated)
+dataset: {"read": 1058, "after_verdict_filter": 782, "after_dedupe": 727, "rows": 1040, "tokens": 1118648, "supervised_tokens": 34400, "supervised_share": 0.0308}
+Loading weights: 100% 311/311 [00:01<00:00, 172.10it/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+trainable params: 10,092,544 / 606,142,464 (1.67%)
+  0% 0/130 [00:00<?, ?it/s]
+Downloading bytes:           |  0.00B            
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+
+Fetching 7 files: 100% 7/7 [00:00<00:00, 1135.00it/s]
+
+Download complete:           |  0.00B            
+
+Reconstruction complete: |          |  0.00B /  0.00B                         
+
+
+Downloading bytes:           |  0.00B            
+
+
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+
+
+
+Fetching 21 files: 100% 21/21 [00:00<00:00, 1458.09it/s]
+
+
+
+Download complete:           |  0.00B            
+
+
+
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+Download complete:           |  0.00B            
+
+Downloading bytes:           |  0.00B            
+
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            
+
+
+Fetching 8 files: 100% 8/8 [00:00<00:00, 1288.77it/s]
+
+Download complete:           |  0.00B            
+
+Download complete:           |  0.00B            
+Reconstruction complete: |          |  0.00B /  0.00B            
+  2% 3/130 [00:16<10:35,  5.01s/it][W1207 09:33:29.097765396 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1614807040 bytes (free: 1050476544, total: 15637086208).
+  4% 5/130 [00:26<10:34,  5.08s/it]  step 5/130  loss 0.6456  eta 11.1 min
+{'loss': '0.6456', 'grad_norm': '3.277', 'learning_rate': '8e-05', 'epoch': '0.03846'}
+  4% 5/130 [00:26<10:34,  5.08s/it][W1207 09:33:38.342293924 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1736441856 bytes (free: 48037888, total: 15637086208).
+  8% 10/130 [00:50<09:56,  4.97s/it]  step 10/130  loss 0.3392  eta 10.3 min
+{'loss': '0.3392', 'grad_norm': '3.784', 'learning_rate': '0.00018', 'epoch': '0.07692'}
+ 12% 15/130 [01:16<09:54,  5.17s/it]  step 15/130  loss 0.2042  eta 9.8 min
+{'loss': '0.2042', 'grad_norm': '1.858', 'learning_rate': '0.0001995', 'epoch': '0.1154'}
+ 15% 20/130 [01:43<09:57,  5.44s/it]  step 20/130  loss 0.0887  eta 9.5 min
+{'loss': '0.08866', 'grad_norm': '0.9194', 'learning_rate': '0.0001972', 'epoch': '0.1538'}
+ 19% 25/130 [02:10<09:30,  5.43s/it]  step 25/130  loss 0.0513  eta 9.2 min
+{'loss': '0.05134', 'grad_norm': '0.5284', 'learning_rate': '0.0001934', 'epoch': '0.1923'}
+ 23% 30/130 [02:37<08:50,  5.30s/it]  step 30/130  loss 0.0114  eta 8.8 min
+{'loss': '0.01135', 'grad_norm': '0.1865', 'learning_rate': '0.0001879', 'epoch': '0.2308'}
+ 27% 35/130 [03:03<08:12,  5.18s/it]  step 35/130  loss 0.0087  eta 8.3 min
+{'loss': '0.008678', 'grad_norm': '0.1176', 'learning_rate': '0.0001809', 'epoch': '0.2692'}
+ 31% 40/130 [03:29<07:48,  5.20s/it]  step 40/130  loss 0.0280  eta 7.9 min
+{'loss': '0.02802', 'grad_norm': '1.828', 'learning_rate': '0.0001725', 'epoch': '0.3077'}
+ 35% 45/130 [03:55<07:22,  5.20s/it]  step 45/130  loss 0.0229  eta 7.4 min
+{'loss': '0.02294', 'grad_norm': '0.4827', 'learning_rate': '0.0001629', 'epoch': '0.3462'}
+ 38% 50/130 [04:24<07:19,  5.50s/it]  step 50/130  loss 0.0205  eta 7.1 min
+{'loss': '0.02051', 'grad_norm': '0.1635', 'learning_rate': '0.0001522', 'epoch': '0.3846'}
+ 42% 55/130 [04:52<07:06,  5.69s/it]  step 55/130  loss 0.0159  eta 6.6 min
+{'loss': '0.0159', 'grad_norm': '0.4176', 'learning_rate': '0.0001407', 'epoch': '0.4231'}
+ 46% 60/130 [05:18<06:12,  5.32s/it]  step 60/130  loss 0.0072  eta 6.2 min
+{'loss': '0.00724', 'grad_norm': '0.4189', 'learning_rate': '0.0001284', 'epoch': '0.4615'}
+ 50% 65/130 [05:45<05:44,  5.30s/it]  step 65/130  loss 0.0196  eta 5.8 min
+{'loss': '0.01959', 'grad_norm': '1.094', 'learning_rate': '0.0001156', 'epoch': '0.5'}
+ 54% 70/130 [06:14<05:46,  5.77s/it]  step 70/130  loss 0.0038  eta 5.4 min
+{'loss': '0.003794', 'grad_norm': '0.08678', 'learning_rate': '0.0001026', 'epoch': '0.5385'}
+ 58% 75/130 [06:42<05:13,  5.70s/it]  step 75/130  loss 0.0016  eta 4.9 min
+{'loss': '0.001613', 'grad_norm': '0.06869', 'learning_rate': '8.955e-05', 'epoch': '0.5769'}
+ 62% 80/130 [07:08<04:21,  5.22s/it]  step 80/130  loss 0.0188  eta 4.5 min
+{'loss': '0.01879', 'grad_norm': '1.19', 'learning_rate': '7.666e-05', 'epoch': '0.6154'}
+ 65% 85/130 [07:36<04:19,  5.78s/it]  step 85/130  loss 0.0123  eta 4.0 min
+{'loss': '0.01234', 'grad_norm': '0.3683', 'learning_rate': '6.416e-05', 'epoch': '0.6538'}
+ 69% 90/130 [08:03<03:33,  5.33s/it]  step 90/130  loss 0.0106  eta 3.6 min
+{'loss': '0.0106', 'grad_norm': '0.1235', 'learning_rate': '5.228e-05', 'epoch': '0.6923'}
+ 73% 95/130 [08:30<03:08,  5.39s/it]  step 95/130  loss 0.0022  eta 3.1 min
+{'loss': '0.002225', 'grad_norm': '0.01392', 'learning_rate': '4.122e-05', 'epoch': '0.7308'}
+ 77% 100/130 [08:56<02:39,  5.30s/it]  step 100/130  loss 0.0017  eta 2.7 min
+{'loss': '0.001721', 'grad_norm': '0.01053', 'learning_rate': '3.116e-05', 'epoch': '0.7692'}
+ 81% 105/130 [09:23<02:13,  5.36s/it]  step 105/130  loss 0.0015  eta 2.2 min
+{'loss': '0.001456', 'grad_norm': '0.0454', 'learning_rate': '2.229e-05', 'epoch': '0.8077'}
+ 85% 110/130 [09:50<01:45,  5.25s/it]  step 110/130  loss 0.0035  eta 1.8 min
+{'loss': '0.003465', 'grad_norm': '0.1704', 'learning_rate': '1.474e-05', 'epoch': '0.8462'}
+ 88% 115/130 [10:19<01:25,  5.67s/it]  step 115/130  loss 0.0019  eta 1.3 min
+{'loss': '0.001913', 'grad_norm': '0.02128', 'learning_rate': '8.645e-06', 'epoch': '0.8846'}
+ 92% 120/130 [10:47<00:56,  5.64s/it]  step 120/130  loss 0.0027  eta 0.9 min
+{'loss': '0.002666', 'grad_norm': '0.04254', 'learning_rate': '4.118e-06', 'epoch': '0.9231'}
+ 96% 125/130 [11:14<00:27,  5.43s/it]  step 125/130  loss 0.0017  eta 0.5 min
+{'loss': '0.00171', 'grad_norm': '0.06575', 'learning_rate': '1.231e-06', 'epoch': '0.9615'}
+100% 130/130 [11:42<00:00,  5.62s/it]  step 130/130  loss 0.0043  eta 0.0 min
+{'loss': '0.004327', 'grad_norm': '0.008283', 'learning_rate': '3.427e-08', 'epoch': '1'}
+{'train_runtime': '702.7', 'train_samples_per_second': '1.48', 'train_steps_per_second': '0.185', 'train_loss': '0.05884', 'epoch': '1'}
+100% 130/130 [11:42<00:00,  5.41s/it]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+saved adapter → /content/lab21/lab21/adapters/n21-lora  (11.7 min)
+
+rows 1040 · supervised 3.1% of tokens · 10,092,544 trainable params · 11.7 min
+Loss giảm chưa nói lên điều gì. Bước 3 mới trả lời: model có làm đúng task trên dev không?
